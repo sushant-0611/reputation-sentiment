@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Reputation Score (0-100)",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.8687,
+  "mae": 4.36,
+  "rmse": 5.21,
+  "features": [
+    {
+      "name": "engagement_percent",
+      "label": "Engagement Percent",
+      "type": "number",
+      "min": 1,
+      "max": 20
+    }
+  ],
+  "importances": [
+    {
+      "name": "engagement_percent",
+      "label": "Engagement Percent",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
